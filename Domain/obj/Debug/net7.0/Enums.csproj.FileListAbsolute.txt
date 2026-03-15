@@ -1,0 +1,11 @@
+/Volumes/Other/projects/Figure/FigureGame/Enums/bin/Debug/net7.0/Enums.deps.json
+/Volumes/Other/projects/Figure/FigureGame/Enums/bin/Debug/net7.0/Enums.dll
+/Volumes/Other/projects/Figure/FigureGame/Enums/bin/Debug/net7.0/Enums.pdb
+/Volumes/Other/projects/Figure/FigureGame/Enums/obj/Debug/net7.0/Enums.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Other/projects/Figure/FigureGame/Enums/obj/Debug/net7.0/Enums.AssemblyInfoInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/Enums/obj/Debug/net7.0/Enums.AssemblyInfo.cs
+/Volumes/Other/projects/Figure/FigureGame/Enums/obj/Debug/net7.0/Enums.csproj.CoreCompileInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/Enums/obj/Debug/net7.0/Enums.dll
+/Volumes/Other/projects/Figure/FigureGame/Enums/obj/Debug/net7.0/refint/Enums.dll
+/Volumes/Other/projects/Figure/FigureGame/Enums/obj/Debug/net7.0/Enums.pdb
+/Volumes/Other/projects/Figure/FigureGame/Enums/obj/Debug/net7.0/ref/Enums.dll

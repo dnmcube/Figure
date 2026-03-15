@@ -1,0 +1,15 @@
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/bin/Debug/net7.0/GameSystem.deps.json
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/bin/Debug/net7.0/GameSystem.dll
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/bin/Debug/net7.0/GameSystem.pdb
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/bin/Debug/net7.0/Domain.dll
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/bin/Debug/net7.0/Domain.pdb
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/obj/Debug/net7.0/GameSystem.csproj.AssemblyReference.cache
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/obj/Debug/net7.0/GameSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/obj/Debug/net7.0/GameSystem.AssemblyInfoInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/obj/Debug/net7.0/GameSystem.AssemblyInfo.cs
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/obj/Debug/net7.0/GameSystem.csproj.CoreCompileInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/obj/Debug/net7.0/GameSystem.csproj.CopyComplete
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/obj/Debug/net7.0/GameSystem.dll
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/obj/Debug/net7.0/refint/GameSystem.dll
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/obj/Debug/net7.0/GameSystem.pdb
+/Volumes/Other/projects/Figure/FigureGame/GameSystem/obj/Debug/net7.0/ref/GameSystem.dll

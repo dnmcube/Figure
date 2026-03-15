@@ -1,0 +1,17 @@
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/bin/Debug/net7.0/GraphicSystem.deps.json
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/bin/Debug/net7.0/GraphicSystem.dll
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/bin/Debug/net7.0/GraphicSystem.pdb
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/obj/Debug/net7.0/GraphicSystem.csproj.AssemblyReference.cache
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/obj/Debug/net7.0/GraphicSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/obj/Debug/net7.0/GraphicSystem.AssemblyInfoInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/obj/Debug/net7.0/GraphicSystem.AssemblyInfo.cs
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/obj/Debug/net7.0/GraphicSystem.csproj.CoreCompileInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/obj/Debug/net7.0/GraphicSystem.dll
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/obj/Debug/net7.0/refint/GraphicSystem.dll
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/obj/Debug/net7.0/GraphicSystem.pdb
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/obj/Debug/net7.0/ref/GraphicSystem.dll
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/bin/Debug/net7.0/Domain.dll
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/bin/Debug/net7.0/Domain.pdb
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/obj/Debug/net7.0/GraphicSystem.csproj.CopyComplete
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/bin/Debug/net7.0/GameSystem.dll
+/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/bin/Debug/net7.0/GameSystem.pdb

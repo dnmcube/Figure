@@ -1,0 +1,12 @@
+/Volumes/Other/projects/Figure/FigureGame/Engine/bin/Debug/net7.0/Engine.deps.json
+/Volumes/Other/projects/Figure/FigureGame/Engine/bin/Debug/net7.0/Engine.dll
+/Volumes/Other/projects/Figure/FigureGame/Engine/bin/Debug/net7.0/Engine.pdb
+/Volumes/Other/projects/Figure/FigureGame/Engine/obj/Debug/net7.0/Engine.csproj.AssemblyReference.cache
+/Volumes/Other/projects/Figure/FigureGame/Engine/obj/Debug/net7.0/Engine.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Other/projects/Figure/FigureGame/Engine/obj/Debug/net7.0/Engine.AssemblyInfoInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/Engine/obj/Debug/net7.0/Engine.AssemblyInfo.cs
+/Volumes/Other/projects/Figure/FigureGame/Engine/obj/Debug/net7.0/Engine.csproj.CoreCompileInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/Engine/obj/Debug/net7.0/Engine.dll
+/Volumes/Other/projects/Figure/FigureGame/Engine/obj/Debug/net7.0/refint/Engine.dll
+/Volumes/Other/projects/Figure/FigureGame/Engine/obj/Debug/net7.0/Engine.pdb
+/Volumes/Other/projects/Figure/FigureGame/Engine/obj/Debug/net7.0/ref/Engine.dll

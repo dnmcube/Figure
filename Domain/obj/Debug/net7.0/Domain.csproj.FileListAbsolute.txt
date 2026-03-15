@@ -1,0 +1,11 @@
+/Volumes/Other/projects/Figure/FigureGame/Domain/bin/Debug/net7.0/Domain.deps.json
+/Volumes/Other/projects/Figure/FigureGame/Domain/bin/Debug/net7.0/Domain.dll
+/Volumes/Other/projects/Figure/FigureGame/Domain/bin/Debug/net7.0/Domain.pdb
+/Volumes/Other/projects/Figure/FigureGame/Domain/obj/Debug/net7.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Other/projects/Figure/FigureGame/Domain/obj/Debug/net7.0/Domain.AssemblyInfoInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/Domain/obj/Debug/net7.0/Domain.AssemblyInfo.cs
+/Volumes/Other/projects/Figure/FigureGame/Domain/obj/Debug/net7.0/Domain.csproj.CoreCompileInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/Domain/obj/Debug/net7.0/Domain.dll
+/Volumes/Other/projects/Figure/FigureGame/Domain/obj/Debug/net7.0/refint/Domain.dll
+/Volumes/Other/projects/Figure/FigureGame/Domain/obj/Debug/net7.0/Domain.pdb
+/Volumes/Other/projects/Figure/FigureGame/Domain/obj/Debug/net7.0/ref/Domain.dll

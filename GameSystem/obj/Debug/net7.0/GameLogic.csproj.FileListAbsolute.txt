@@ -1,0 +1,15 @@
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/bin/Debug/net7.0/GameLogic.deps.json
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/bin/Debug/net7.0/GameLogic.dll
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/bin/Debug/net7.0/GameLogic.pdb
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/bin/Debug/net7.0/Domain.dll
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/bin/Debug/net7.0/Domain.pdb
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/obj/Debug/net7.0/GameLogic.csproj.AssemblyReference.cache
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/obj/Debug/net7.0/GameLogic.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/obj/Debug/net7.0/GameLogic.AssemblyInfoInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/obj/Debug/net7.0/GameLogic.AssemblyInfo.cs
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/obj/Debug/net7.0/GameLogic.csproj.CoreCompileInputs.cache
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/obj/Debug/net7.0/GameLogic.csproj.CopyComplete
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/obj/Debug/net7.0/GameLogic.dll
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/obj/Debug/net7.0/refint/GameLogic.dll
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/obj/Debug/net7.0/GameLogic.pdb
+/Volumes/Other/projects/Figure/FigureGame/GameLogic/obj/Debug/net7.0/ref/GameLogic.dll

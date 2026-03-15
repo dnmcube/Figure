@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "SE5yxZKUerr9NMTBYVTRAHYNPnW3UnAZgcdP906sIk0jeKEcg/TFQlrFLcG1uiP81jEcUG5UZ44SSJXwmnnplg==",
+  "success": true,
+  "projectFilePath": "/Volumes/Other/projects/Figure/FigureGame/GraphicSystem/GraphicSystem.csproj",
+  "expectedPackageFiles": [
+    "/Users/nurlanjaimakhanov/.nuget/packages/csfml/3.0.0/csfml.3.0.0.nupkg.sha512",
+    "/Users/nurlanjaimakhanov/.nuget/packages/sfml.audio/3.0.0/sfml.audio.3.0.0.nupkg.sha512",
+    "/Users/nurlanjaimakhanov/.nuget/packages/sfml.graphics/3.0.0/sfml.graphics.3.0.0.nupkg.sha512",
+    "/Users/nurlanjaimakhanov/.nuget/packages/sfml.net/3.0.0/sfml.net.3.0.0.nupkg.sha512",
+    "/Users/nurlanjaimakhanov/.nuget/packages/sfml.system/3.0.0/sfml.system.3.0.0.nupkg.sha512",
+    "/Users/nurlanjaimakhanov/.nuget/packages/sfml.window/3.0.0/sfml.window.3.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
